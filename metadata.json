@@ -1,0 +1,6 @@
+{
+  "name": "CivicPulse Infrastructure Reporting Platform",
+  "description": "Public infrastructure reporting platform for citizen submissions across Indian cities and panchayats with real-time camera hardware capture, instant AI visual damage assessment, Nagarik AI assistant, municipal capital projects tracking, SLA monitoring, and duplicate detection.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
